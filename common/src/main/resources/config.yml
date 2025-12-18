@@ -178,6 +178,7 @@ leaderboards:
   update_period: 6000
   update_delay: 6000
 start_level: 0
+max_prestige: 10
 enable_skill_commands: true
 check_block_replace:
   enabled: true

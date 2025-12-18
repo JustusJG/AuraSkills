@@ -1,0 +1,4 @@
+power:
+  expression: 'prestige * base' # minimum power level to prestige
+  multiplier: 1.0
+  base: 1000.0
